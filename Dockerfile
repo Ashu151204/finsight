@@ -18,7 +18,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 COPY backend/requirements.txt ./backend/requirements.txt
-RUN pip install --no-cache-dir -r backend/requirements.txt
+RUN pip install --no-cache-dir --prefer-binary --default-timeout=180 --retries 10 -r backend/requirements.txt
 
 COPY backend ./backend
 COPY demo_reports ./demo_reports
@@ -29,4 +29,4 @@ RUN mkdir -p /app/data/uploads /app/data/qdrant_storage
 WORKDIR /app/backend
 EXPOSE 8000
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
