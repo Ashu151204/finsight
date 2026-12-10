@@ -1,0 +1,158 @@
+[
+  {
+    "filename": "NVIDIA_2024_Annual_Report.pdf",
+    "company": "NVIDIA",
+    "financial_year": "2024",
+    "document_type": "annual_report",
+    "pages": 174,
+    "p1_title": "2024  NVIDIA Corporation Annual Review  Notice of Annual Meeting Proxy Statement Form 10-K ",
+    "statement_pages": {
+      "income": 126,
+      "balance": 139,
+      "cashflow": 141
+    }
+  },
+  {
+    "filename": "NVIDIA_2025_Annual_Report.pdf",
+    "company": "NVIDIA",
+    "financial_year": "2025",
+    "document_type": "annual_report",
+    "pages": 181,
+    "p1_title": "2025 NVIDIA Corporation Annual Review Notice of Annual Meeting Proxy Statement Form 10-K ",
+    "statement_pages": {
+      "income": 144,
+      "balance": 146,
+      "cashflow": 148
+    }
+  },
+  {
+    "filename": "NVIDIA_2026_Annual_Report.pdf",
+    "company": "NVIDIA",
+    "financial_year": "2026",
+    "document_type": "annual_report",
+    "pages": 175,
+    "p1_title": "2026 NVIDIA Corporation Annual Review Notice of Annual Meeting Proxy Statement Form 10-K ",
+    "statement_pages": {
+      "income": 139,
+      "balance": 141,
+      "cashflow": 143
+    }
+  },
+  {
+    "filename": "Apple_2024_10K.pdf",
+    "company": "Apple",
+    "financial_year": "2024",
+    "document_type": "annual_report",
+    "pages": 121,
+    "p1_title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-K (Mark One) \u2612 ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended September\u00a028, 2024 or \u2610 TRANSITION REPORT PU",
+    "statement_pages": {
+      "income": 32,
+      "balance": 34,
+      "cashflow": 36
+    }
+  },
+  {
+    "filename": "Apple_2025_10K.pdf",
+    "company": "Apple",
+    "financial_year": "2025",
+    "document_type": "annual_report",
+    "pages": 80,
+    "p1_title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-K (Mark One) \u2612 ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended September\u00a027, 2025 or \u2610 TRANSITION REPORT PU",
+    "statement_pages": {
+      "income": 32,
+      "balance": 34,
+      "cashflow": 36
+    }
+  },
+  {
+    "filename": "Apple_2026_Report.pdf",
+    "company": "Apple",
+    "financial_year": "2026",
+    "document_type": "annual_report",
+    "pages": 123,
+    "p1_title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-K (Mark One) \u2612 ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended September\u00a026, 2026 or \u2610 TRANSITION REPORT PU",
+    "statement_pages": {
+      "income": 35,
+      "balance": 37,
+      "cashflow": 39
+    }
+  },
+  {
+    "filename": "Amazon_2023_10K.pdf",
+    "company": "Amazon",
+    "financial_year": "2023",
+    "document_type": "annual_report",
+    "pages": 92,
+    "p1_title": "A N N U A L R E P O R T 2 0 2 3 ",
+    "statement_pages": {
+      "income": 40,
+      "cashflow": 42,
+      "balance": 52
+    }
+  },
+  {
+    "filename": "Amazon_2024_10K.pdf",
+    "company": "Amazon",
+    "financial_year": "2024",
+    "document_type": "annual_report",
+    "pages": 91,
+    "p1_title": "A N N U A L R E P O R T 2 0 2 4 ",
+    "statement_pages": {
+      "income": 40,
+      "cashflow": 41,
+      "balance": 51
+    }
+  },
+  {
+    "filename": "Amazon_2025_10K.pdf",
+    "company": "Amazon",
+    "financial_year": "2025",
+    "document_type": "annual_report",
+    "pages": 92,
+    "p1_title": "A N N U A L R E P O R T 2 0 2 5 ",
+    "statement_pages": {
+      "income": 39,
+      "cashflow": 39,
+      "balance": 50
+    }
+  },
+  {
+    "filename": "Microsoft_2024_10K.pdf",
+    "company": "Microsoft",
+    "financial_year": "2024",
+    "document_type": "annual_report",
+    "pages": 170,
+    "p1_title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION FORM 10-K MICROSOFT CORPORATION Fiscal Year Ended June 30, 2024",
+    "statement_pages": {
+      "income": 56,
+      "balance": 58,
+      "cashflow": 59
+    }
+  },
+  {
+    "filename": "Microsoft_2025_10K.pdf",
+    "company": "Microsoft",
+    "financial_year": "2025",
+    "document_type": "annual_report",
+    "pages": 158,
+    "p1_title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION FORM 10-K MICROSOFT CORPORATION Fiscal Year Ended June 30, 2025",
+    "statement_pages": {
+      "income": 49,
+      "balance": 51,
+      "cashflow": 52
+    }
+  },
+  {
+    "filename": "Microsoft_2026_10K.pdf",
+    "company": "Microsoft",
+    "financial_year": "2026",
+    "document_type": "annual_report",
+    "pages": 138,
+    "p1_title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION FORM 10-K MICROSOFT CORPORATION Fiscal Year Ended June 30, 2026",
+    "statement_pages": {
+      "income": 52,
+      "balance": 54,
+      "cashflow": 55
+    }
+  }
+]
